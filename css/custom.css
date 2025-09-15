@@ -1,0 +1,117 @@
+
+/* General Styles */
+.navbar {
+    background-color: green;
+}
+
+.bg-card{
+
+	background-color: green; 
+	color: white;
+}
+.text-success{
+	text-decoration: none;
+	 
+	color: green !important; 
+}
+
+.text-green{
+    color: green !important; 
+
+
+}
+.card-deposit{
+
+	min-height: 250px;
+}
+
+.nav-link-custom {
+    text-decoration: none;
+    color: inherit;
+}
+
+.favicon {
+    max-width: 40px;
+}
+
+.link-custom {
+    text-decoration: none;
+    color: inherit;
+    pointer-events: auto; /* Ensures it remains clickable */
+}
+
+.link-custom:hover {
+    background-color: inherit !important; /* Removes hover background */
+    color: inherit !important;           /* Removes hover text color change */
+    cursor: default !important;          /* Removes pointer cursor */
+    text-decoration: none !important;    /* Removes underline */
+}
+
+/* Progress bar styles */
+.progress-custom {
+    height: 24px;
+}
+
+.progress-bar {
+    width: 80%;
+    background-color: green;
+}
+
+
+.no-hover:hover {
+    background-color: inherit !important;
+    box-shadow: none !important;
+    cursor: default !important;
+    outline: none !important;
+}
+
+
+
+    .stack-top {
+        position: absolute;
+        top: 0;
+        right: 0;
+        transform: translate(29.29%, -100%) rotate(45deg);
+        transform-origin: bottom left;
+        text-align: center;
+        width: 120px;
+        padding: 4px 0 calc(var(--d) + 4px);
+        color: black; /* Default text color */
+        background: linear-gradient(135deg, transparent var(--g), var(--c) calc(var(--g) - 0.3px)) left,
+                    linear-gradient(-135deg, transparent var(--g), var(--c) calc(var(--g) - 0.3px)) right;
+        background-size: 51% 100%;
+        background-repeat: no-repeat;
+        clip-path: polygon(0 0, 100% 0, 100% 100%, calc(100% - var(--d)) calc(100% - var(--d)), var(--d) calc(100% - var(--d)), 0 100%);
+        --d: 0px;
+        --g: 19px;
+        --c: white;
+    }
+
+
+
+
+      /* Styling for WhatsApp icon */
+  .whatsapp-icon {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366;
+    color: white;
+    padding: 20px; /* Equal padding for a perfect circle */
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    font-size: 24px;
+    z-index: 1000;
+    width: 60px; /* Ensure a fixed width */
+    height: 60px; /* Ensure a fixed height */
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Centers the icon inside the circle */
+  }
+  .whatsapp-icon:hover {
+    text-decoration: none;
+    background-color: green;
+    color: white;
+
+  }
+  
